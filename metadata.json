@@ -1,0 +1,6 @@
+{
+  "name": "Document Summary Assistant",
+  "description": "Smart document and image summarizer with PDF parsing, OCR text extraction, adjustable summary lengths, key insight highlights, and improvement suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
